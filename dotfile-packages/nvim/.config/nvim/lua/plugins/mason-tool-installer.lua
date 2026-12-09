@@ -11,7 +11,8 @@ return {
             "lua_ls",
             "bash-language-server",
             "rust_analyzer",
-            "basedpyright"
+            "basedpyright",
+            "neocmakelsp",
         },
 
         run_on_start = true,
