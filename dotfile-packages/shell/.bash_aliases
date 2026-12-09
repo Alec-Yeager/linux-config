@@ -4,6 +4,7 @@ alias gcm="git commit -m"
 alias gs="git status"
 alias gsw="git switch"
 alias gswm="git switch master"
+alias gp="git push"
 alias gpr="git pull --recurse-submodules && git submodule update --init --recursive"
 alias nvconf="nvim ${HOME}/.config/nvim"
 
