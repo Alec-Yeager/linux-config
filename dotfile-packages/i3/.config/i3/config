@@ -178,7 +178,7 @@ bindsym Ctrl+Shift+3 exec "flameshot gui --clipboard -p ~/Media/Screenshots"
 bindsym Ctrl+Shift+2 exec "flameshot full --clipboard -p ~/Media/Screenshots"
 bindsym $mod+Ctrl+s exec "systemctl sleep"
 
-bindsym $mod+Ctrl+l exec "i3lock -c 111111"
+bindsym --release $mod+Ctrl+l exec "i3lock -c 111111"
 
 # resize window (you can also use the mouse for that)
 mode "resize" {
@@ -216,7 +216,7 @@ client.placeholder      #000000 #0C0C0C #FFFFFF #000000   #0C0C0C
 
 client.background       #FFFFFF
 
-# include config-local
+include config-local
 
 exec --no-startup-id picom -b
 exec --no-startup-id fcitx5
