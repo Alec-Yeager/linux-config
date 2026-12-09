@@ -67,8 +67,8 @@ end, { desc = "Live grep in current dir" })
 vim.keymap.set("n", "grh", "<cmd>LspClangdSwitchSourceHeader<cr>", { desc = "Switch Source/Header (C/C++)" })
 
 -- Aerial
-vim.keymap.set("n", "<C-{>", "<cmd>ArialPrev<CR>", { desc = "Jump to prev symbol" })
-vim.keymap.set("n", "<C-}>", "<cmd>ArialNext<CR>", { desc = "Jump to next symbol" })
+vim.keymap.set("n", "[f", "<cmd>AerialPrev<CR>", { desc = "Jump to prev symbol" })
+vim.keymap.set("n", "]f", "<cmd>AerialNext<CR>", { desc = "Jump to next symbol" })
 vim.keymap.set("n", "<leader>a", "<cmd>AerialToggle<CR>", { desc = "Toggle Aerial" })
 
 -- git
