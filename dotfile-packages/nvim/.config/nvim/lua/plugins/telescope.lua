@@ -15,7 +15,7 @@ spec = {
 				find_command = { "rg", "--files", "--color", "never", "--hidden", "--glob", "!**/.git*" },
 				follow = true,
 			},
-			live_grep = { additional_args = { "--hidden", "--follow", "--glob=!**/.git/*" } },
+			live_grep = { additional_args = { "--hidden", "--follow", "--glob=!**/.git/*", "--auto-hybrid-regex" } },
 			grep_string = { additional_args = { "--hidden", "--follow", "--glob=!**/.git/*" } },
 		},
 	},
